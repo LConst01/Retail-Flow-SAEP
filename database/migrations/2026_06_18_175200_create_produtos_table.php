@@ -13,7 +13,6 @@ return new class extends Migration
     {
         Schema::create('produtos', function (Blueprint $table) {
             $table->id();
-            $table->timestamps();
             $table->string('nome', 100);
             $table->integer('codigo_produto')->unique();
             $table->string('categoria', 100);
@@ -21,6 +20,7 @@ return new class extends Migration
             $table->string('temperatura', 100);
             $table->date('data_validade');
             $table->datetime('data_cadastro');
+            $table->timestamps();
         });
     }
 

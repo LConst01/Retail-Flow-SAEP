@@ -13,11 +13,11 @@ return new class extends Migration
     {
         Schema::create('movimentos', function (Blueprint $table) {
             $table->id();
-            $table->timestamps();
             $table->foreignId('estoque_id')->contrained()->cascadeOnDelete();
-            $table->enum('tipo_movimento');
+            $table->enum('tipo_movimento', ['entrada', 'saida']);
             $table->integer('quantidade');
             $table->datetime('data_movimento');
+            $table->timestamps();
         });
     }
 

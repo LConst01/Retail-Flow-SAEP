@@ -13,11 +13,11 @@ return new class extends Migration
     {
         Schema::create('estoques', function (Blueprint $table) {
             $table->id();
-            $table->timestamps();
-            $table->foreignId('peca_id')->constrained()->cascadeOnDelete();
+            $table->foreignId('produto_id')->constrained()->cascadeOnDelete();
             $table->integer('num_estoque')->unique();
             $table->integer('estoque_atual');
             $table->integer('estoque_min');
+            $table->timestamps();
         });
     }
 

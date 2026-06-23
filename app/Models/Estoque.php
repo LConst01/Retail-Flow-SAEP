@@ -9,7 +9,7 @@ use Aoo\Models\Movimento;
 class Estoque extends Model
 {
     protected $fillable = [
-        'peca_id', 'num_estoque', 'estoque_atual', 'estoque_min'
+        'produto_id', 'num_estoque', 'estoque_atual', 'estoque_min'
     ];
 
     public function produto() {
